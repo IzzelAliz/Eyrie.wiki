@@ -1,1 +1,1 @@
-Welcome to the Eyrie wiki!
+欢迎来到 Eyrie Wiki
